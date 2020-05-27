@@ -5,7 +5,7 @@ General information
 - [Environment](https://github.com/ProteGO-Safe/backend/wiki/Environment)
 - [Cloning and building](https://github.com/ProteGO-Safe/backend/wiki/Cloning-and-building)
 - [Required Credentials](https://github.com/ProteGO-Safe/backend/wiki/Required-Credentials)
-- [Deploy]()
+- [Deploy](https://github.com/ProteGO-Safe/backend/wiki/Deploy)
 - [Test]()
 - [Destroy]()
 - [License]()
