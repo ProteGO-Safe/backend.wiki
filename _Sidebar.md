@@ -7,6 +7,6 @@ General information
 - [Required Credentials](https://github.com/ProteGO-Safe/backend/wiki/Required-Credentials)
 - [Deploy](https://github.com/ProteGO-Safe/backend/wiki/Deploy)
 - [Test](https://github.com/ProteGO-Safe/backend/wiki/Test)
-- [Destroy]()
+- [Destroy](https://github.com/ProteGO-Safe/backend/wiki/Destroy)
 - [License]()
 - [Trademarks]()
