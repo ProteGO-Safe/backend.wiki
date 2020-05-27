@@ -10,3 +10,6 @@ General information
 - [Destroy](https://github.com/ProteGO-Safe/backend/wiki/Destroy)
 - [License](https://github.com/ProteGO-Safe/backend/wiki/License)
 - [Trademarks](https://github.com/ProteGO-Safe/backend/wiki/Trademarks)
+
+Project documentation
+- [Project repository](https://github.com/ProteGO-Safe/backend)
