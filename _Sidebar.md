@@ -6,7 +6,7 @@ General information
 - [Cloning and building](https://github.com/ProteGO-Safe/backend/wiki/Cloning-and-building)
 - [Required Credentials](https://github.com/ProteGO-Safe/backend/wiki/Required-Credentials)
 - [Deploy](https://github.com/ProteGO-Safe/backend/wiki/Deploy)
-- [Test]()
+- [Test](https://github.com/ProteGO-Safe/backend/wiki/Test)
 - [Destroy]()
 - [License]()
 - [Trademarks]()
