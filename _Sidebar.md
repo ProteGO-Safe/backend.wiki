@@ -8,5 +8,5 @@ General information
 - [Deploy](https://github.com/ProteGO-Safe/backend/wiki/Deploy)
 - [Test](https://github.com/ProteGO-Safe/backend/wiki/Test)
 - [Destroy](https://github.com/ProteGO-Safe/backend/wiki/Destroy)
-- [License]()
+- [License](https://github.com/ProteGO-Safe/backend/wiki/License)
 - [Trademarks]()
