@@ -4,7 +4,7 @@ General information
 - [Solution](https://github.com/ProteGO-Safe/backend/wiki/Solution)
 - [Environment](https://github.com/ProteGO-Safe/backend/wiki/Environment)
 - [Cloning and building](https://github.com/ProteGO-Safe/backend/wiki/Cloning-and-building)
-- [Required Credentials]()
+- [Required Credentials](https://github.com/ProteGO-Safe/backend/wiki/Required-Credentials)
 - [Deploy]()
 - [Test]()
 - [Destroy]()
