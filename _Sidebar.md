@@ -3,7 +3,7 @@ General information
 - [Use-case](https://github.com/ProteGO-Safe/backend/wiki/Use-case)
 - [Solution](https://github.com/ProteGO-Safe/backend/wiki/Solution)
 - [Environment](https://github.com/ProteGO-Safe/backend/wiki/Environment)
-- [Cloning and building]()
+- [Cloning and building](https://github.com/ProteGO-Safe/backend/wiki/Cloning-and-building)
 - [Required Credentials]()
 - [Deploy]()
 - [Test]()
