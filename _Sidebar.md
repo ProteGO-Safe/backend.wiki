@@ -9,4 +9,4 @@ General information
 - [Test](https://github.com/ProteGO-Safe/backend/wiki/Test)
 - [Destroy](https://github.com/ProteGO-Safe/backend/wiki/Destroy)
 - [License](https://github.com/ProteGO-Safe/backend/wiki/License)
-- [Trademarks]()
+- [Trademarks](https://github.com/ProteGO-Safe/backend/wiki/Trademarks)
