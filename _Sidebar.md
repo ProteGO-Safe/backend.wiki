@@ -1,6 +1,6 @@
 General information 
 - [Overview](https://github.com/ProteGO-Safe/backend/wiki/Overview)
-- [Use-case]()
+- [Use-case](https://github.com/ProteGO-Safe/backend/wiki/Use-case)
 - [Solution]()
 - [Environment]()
 - [Cloning and building]()
