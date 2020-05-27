@@ -1,5 +1,4 @@
 General information 
-- [Overview](https://github.com/ProteGO-Safe/backend/wiki/Overview)
 - [Use-case](https://github.com/ProteGO-Safe/backend/wiki/Use-case)
 - [Solution](https://github.com/ProteGO-Safe/backend/wiki/Solution)
 - [Environment](https://github.com/ProteGO-Safe/backend/wiki/Environment)
