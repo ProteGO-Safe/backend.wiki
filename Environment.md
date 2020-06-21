@@ -1,3 +1,0 @@
-FOR THE PURPUSE OF **DEVELOPMENT ENVIRONMENT** PORTABILITY AS WELL AS LOW ENTRY LEVEL FOR OUR COMMUNITY USERS WE USED DOCKER ENGINE AS OUR EXAMPLE DEPLOYMENT ORCHESTRATOR. BELOW EXAMPLE EVEN THOUGH PASSED WITH THE BEST PRACTICES IN MIND IS MEANT FOR **DEVELOPMENT USE ONLY**.
-
-Provided manual give instructions for `docker build`, `stack`, `service` and `secret` commands so please install [Docker Engine](https://docs.docker.com/get-docker/) and make sure [Docker Swarm](https://docs.docker.com/engine/reference/commandline/swarm_init/) is up and running beforehand.
